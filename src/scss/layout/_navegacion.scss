@@ -1,0 +1,79 @@
+@use '../base/variables' as v;
+@use '../base/mixins' as m;
+
+.navegacion-fondo {
+    background-color: v.$grisOscuro;
+}
+
+.inicio {
+    background-image: url(../../src/img/categoria-carnes.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    @include m.tablet {
+        min-height: 50rem;
+    }
+
+    @include m.tablet {
+        .sombra {
+            padding: 1rem 0 3rem 0;
+            background-color: rgba(v.$negro, 0.5);
+        }
+    }
+
+    .header-contenido {
+        @include m.tablet {
+            min-height: 50rem;
+        }
+    }
+}
+
+.header-contenido {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+
+    h1 {
+        max-width: 60rem;
+        color: v.$blanco;
+        font-weight: v.$bold;
+        line-height: 2;
+        text-align: left;
+    }
+}
+
+.navegacion__contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @include m.tablet {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .navegacion__contenido-imagen {
+        max-width: 10rem;
+    }
+}
+
+.navegacion__contenido-enlaces {
+    width: 100%;
+
+    .enlaces__navegacion {
+        display: block;
+        text-align: center;
+        font-weight: v.$black;
+        padding: 1.5rem;
+        font-size: 2rem;
+        color: v.$blanco;
+    }
+
+    @include m.tablet {
+        display: flex;
+        width: auto;
+    }
+}

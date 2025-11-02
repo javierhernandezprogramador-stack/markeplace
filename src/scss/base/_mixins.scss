@@ -1,0 +1,47 @@
+@use 'variables' as v;
+
+//Telefono resposive
+@mixin telefono {
+    @media(min-width: #{v.$telefono}) {
+        @content;
+    }
+}
+
+//Tablet responsive
+@mixin tablet {
+    @media(min-width: #{v.$tablet}) {
+        @content;
+    }
+}
+
+//Computadora de escritorio responsive
+@mixin desktop {
+    @media(min-width: #{v.$desktop}) {
+        @content;
+    }
+}
+
+//contenedor
+@mixin contenedor {
+    width: min(90%, 120rem);
+    margin: 0 auto;
+}
+
+//grip
+@mixin grid($columnas, $separacion) {
+    display: grid;
+    grid-template-columns: repeat($columnas, 1fr);
+    gap: $separacion;
+}
+
+@mixin boton($display, $bgColor) {
+    display: $display;
+    background-color: $bgColor;
+    text-align: center;
+    font-weight: v.$bold;
+    color: v.$blanco;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}

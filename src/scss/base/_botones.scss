@@ -1,0 +1,24 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+
+.boton-block-negro {
+    @include m.boton(block, v.$negro);
+}
+
+.boton-negro {
+    @include m.boton(inline-block, v.$negro);
+}
+
+.boton-amarillo {
+    @include m.boton(inline-block, v.$amarillo);
+}
+
+.boton-verde {
+    @include m.boton(inline-block, v.$verde);
+}
+
+.boton-rojo {
+    @include m.boton(inline-block, v.$rojo);
+    padding: 1.3rem 3rem;
+}
